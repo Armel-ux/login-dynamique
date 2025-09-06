@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: azure;
+}
+.conteiner{
+    border: 2px solid rgb(200, 100, 20);
+    display: flex;
+    justify-content: space-between;
+    width: 600px;
+   overflow: hidden;
+    border-radius: 4px;
+    
+    
+
+}
+.first-part,.third-part {
+    height: 250px;
+    min-width: 300px;
+    margin: 20px;
+    position: relative;
+}
+
+.first-part input{
+    width: 290px;
+    height: 29px;
+    margin: 5px;
+    outline: none;
+}
+.first-part input[type="checkbox"]{
+    height: 15px;
+    width: 10px;
+    position: relative;
+    top: 4px;
+}
+.first-part h1{
+    text-align: center;
+    text-decoration: underline;
+    margin: 10px;
+}
+.first-part a{
+    color: rgb(22, 12, 213);
+    text-decoration: none;
+}
+.first-part a:hover{
+    text-decoration: underline;
+}
+.user-forget{
+    margin: 3px;
+    display: inline-block;
+}
+.new-compte-link {
+    font-size: 16px;
+    position: relative;
+    left: 20px;
+    margin: 5px;
+}
+.new-compte-link:hover{
+    cursor: pointer;
+    color: blueviolet;
+    text-decoration: underline;
+}
+.second-part,.fourth-part{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(234, 103, 47, 0.947);
+    padding: 20px;
+    min-width: 300px; 
+    width:300px;
+}
+.second-part h1{
+    text-decoration: underline;
+    text-transform:capitalize ;
+    color: aliceblue;
+
+}
+.second-part p{
+    font-size: 18px;
+}
+.fourth-part h1{
+    color: aliceblue;
+    text-align: center;
+    text-decoration: underline;
+    margin: 5px;
+    padding: 5px;
+}
+.fourth-part p{
+    font-size: 18px;
+}
+.third-part input{
+    width: 290px;
+    height: 29px;
+    margin: 5px;
+    outline: none;
+}
+.fourth-part{
+    padding: 20PX;
+    transition: transform ease-in-out .6s;
+}
+.first-part,.second-part,.third-part{
+    transition: transform ease 1s;
+}
