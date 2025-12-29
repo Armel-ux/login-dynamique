@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            LOGO
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">A Propos</a></li>
+                <li> <a href="#">Produits</a></li>
+                <li> <a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="main">
+        <h1> Bienvenue sur notre site </h1>
+        <div>
+            <h2> on est le {{jour}} /{{mois}}/{{annee}}</h2>
+            <h2> il est  {{heure}} heure :{{minute}} minute :{{second}} seconde</h2>
+        </div>
+    </div>
+</body>
+</html>
